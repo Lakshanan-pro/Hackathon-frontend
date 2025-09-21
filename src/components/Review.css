@@ -1,0 +1,31 @@
+.review-section {
+  background: linear-gradient(to bottom, #0e0e2c 0%, #121233 100%);
+  color: #f0f0f0;
+  padding: 60px 20px;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+
+.review-section h2 {
+  font-size: 2.5rem;
+  color: #38bdf8;
+  margin-bottom: 30px;
+  text-shadow: 0 0 6px #38bdf888;
+}
+
+.review-card {
+  background: #1e293b;
+  margin: 10px auto;
+  padding: 20px;
+  border-radius: 12px;
+  width: 80%;
+  max-width: 600px;
+  box-shadow: 0 0 12px #0ea5e955;
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+.review-card:hover {
+  transform: scale(1.03);
+}

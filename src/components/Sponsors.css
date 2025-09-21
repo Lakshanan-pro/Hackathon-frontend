@@ -1,0 +1,67 @@
+.sponsors-section {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  padding: 60px 30px;
+  color: #f8fafc;
+  text-align: center;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.sponsors-title {
+  font-size: 3rem;
+  margin-bottom: 30px;
+  background: linear-gradient(90deg, #38bdf8, #a78bfa);
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: flicker 2s infinite;
+}
+
+.sponsor-group {
+  margin-bottom: 50px;
+  animation: fadeInUp 1.2s ease-in-out;
+}
+
+.sponsor-list {
+  list-style: none;
+  padding: 0;
+}
+
+.sponsor-list li {
+  font-size: 1.5rem;
+  margin: 15px 0;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.glow {
+  color: #22d3ee;
+  text-shadow: 0 0 10px #22d3ee, 0 0 20px #22d3ee;
+}
+
+.glow-alt {
+  color: #f472b6;
+  text-shadow: 0 0 10px #f472b6, 0 0 20px #f472b6;
+}
+
+.sponsor-list li:hover {
+  transform: scale(1.1);
+  color: #facc15;
+}
+
+@keyframes flicker {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+    opacity: 1;
+  }
+  20%, 24%, 55% {
+    opacity: 0.4;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}
